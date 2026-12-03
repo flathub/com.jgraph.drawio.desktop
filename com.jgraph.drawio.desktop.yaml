@@ -50,8 +50,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/jgraph/drawio-desktop.git
-        tag: v32.7.4
-        commit: 5e8406789216bed8f043bc503f4927b4034d7a71
+        tag: v32.8.0
+        commit: 729a0ea81db9e5397c8aad95c6dd013fc758829a
         x-checker-data:
           type: json
           url: https://api.github.com/repos/jgraph/drawio-desktop/releases/latest
